@@ -1,0 +1,605 @@
+2026-11-30 01:19:19,218  ERROR    Could not load scrape_cleaning_companies_casablanca.py
+Traceback (most recent call last):
+  File "C:\Users\osman\Desktop\money\app.py", line 438, in load_engine
+    spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\osman\Desktop\money\scrape_cleaning_companies_casablanca.py", line 284, in <module>
+    @dataclass
+     ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1275, in dataclass
+    return wrap(cls)
+           ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1265, in wrap
+    return _process_class(cls, init, repr, eq, order, unsafe_hash,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 983, in _process_class
+    and _is_type(type, cls, dataclasses, dataclasses.KW_ONLY,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 749, in _is_type
+    ns = sys.modules.get(cls.__module__).__dict__
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute '__dict__'. Did you mean: '__dir__'?
+2026-11-30 01:19:19,305  ERROR    Could not load scrape_accountants_casablanca.py
+Traceback (most recent call last):
+  File "C:\Users\osman\Desktop\money\app.py", line 438, in load_engine
+    spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\osman\Desktop\money\scrape_accountants_casablanca.py", line 284, in <module>
+    @dataclass
+     ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1275, in dataclass
+    return wrap(cls)
+           ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1265, in wrap
+    return _process_class(cls, init, repr, eq, order, unsafe_hash,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 983, in _process_class
+    and _is_type(type, cls, dataclasses, dataclasses.KW_ONLY,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 749, in _is_type
+    ns = sys.modules.get(cls.__module__).__dict__
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute '__dict__'. Did you mean: '__dir__'?
+2026-11-30 01:19:19,351  ERROR    Could not load scrape_air_conditioning_casablanca.py
+Traceback (most recent call last):
+  File "C:\Users\osman\Desktop\money\app.py", line 438, in load_engine
+    spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\osman\Desktop\money\scrape_air_conditioning_casablanca.py", line 284, in <module>
+    @dataclass
+     ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1275, in dataclass
+    return wrap(cls)
+           ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1265, in wrap
+    return _process_class(cls, init, repr, eq, order, unsafe_hash,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 983, in _process_class
+    and _is_type(type, cls, dataclasses, dataclasses.KW_ONLY,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 749, in _is_type
+    ns = sys.modules.get(cls.__module__).__dict__
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute '__dict__'. Did you mean: '__dir__'?
+2026-11-30 01:19:19,441  ERROR    Could not load scrape_aluminium_joinery_casablanca.py
+Traceback (most recent call last):
+  File "C:\Users\osman\Desktop\money\app.py", line 438, in load_engine
+    spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\osman\Desktop\money\scrape_aluminium_joinery_casablanca.py", line 284, in <module>
+    @dataclass
+     ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1275, in dataclass
+    return wrap(cls)
+           ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1265, in wrap
+    return _process_class(cls, init, repr, eq, order, unsafe_hash,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 983, in _process_class
+    and _is_type(type, cls, dataclasses, dataclasses.KW_ONLY,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 749, in _is_type
+    ns = sys.modules.get(cls.__module__).__dict__
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute '__dict__'. Did you mean: '__dir__'?
+2026-11-30 01:19:19,518  ERROR    Could not load scrape_architects_casablanca.py
+Traceback (most recent call last):
+  File "C:\Users\osman\Desktop\money\app.py", line 438, in load_engine
+    spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\osman\Desktop\money\scrape_architects_casablanca.py", line 284, in <module>
+    @dataclass
+     ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1275, in dataclass
+    return wrap(cls)
+           ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1265, in wrap
+    return _process_class(cls, init, repr, eq, order, unsafe_hash,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 983, in _process_class
+    and _is_type(type, cls, dataclasses, dataclasses.KW_ONLY,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 749, in _is_type
+    ns = sys.modules.get(cls.__module__).__dict__
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute '__dict__'. Did you mean: '__dir__'?
+2026-11-30 01:19:19,624  ERROR    Could not load scrape_car_rental_casablanca.py
+Traceback (most recent call last):
+  File "C:\Users\osman\Desktop\money\app.py", line 438, in load_engine
+    spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\osman\Desktop\money\scrape_car_rental_casablanca.py", line 284, in <module>
+    @dataclass
+     ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1275, in dataclass
+    return wrap(cls)
+           ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1265, in wrap
+    return _process_class(cls, init, repr, eq, order, unsafe_hash,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 983, in _process_class
+    and _is_type(type, cls, dataclasses, dataclasses.KW_ONLY,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 749, in _is_type
+    ns = sys.modules.get(cls.__module__).__dict__
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute '__dict__'. Did you mean: '__dir__'?
+2026-11-30 01:19:19,717  ERROR    Could not load scrape_communication_agencies_casablanca.py
+Traceback (most recent call last):
+  File "C:\Users\osman\Desktop\money\app.py", line 438, in load_engine
+    spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\osman\Desktop\money\scrape_communication_agencies_casablanca.py", line 284, in <module>
+    @dataclass
+     ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1275, in dataclass
+    return wrap(cls)
+           ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1265, in wrap
+    return _process_class(cls, init, repr, eq, order, unsafe_hash,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 983, in _process_class
+    and _is_type(type, cls, dataclasses, dataclasses.KW_ONLY,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 749, in _is_type
+    ns = sys.modules.get(cls.__module__).__dict__
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute '__dict__'. Did you mean: '__dir__'?
+2026-11-30 01:19:19,767  ERROR    Could not load scrape_electricians_casablanca.py
+Traceback (most recent call last):
+  File "C:\Users\osman\Desktop\money\app.py", line 438, in load_engine
+    spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\osman\Desktop\money\scrape_electricians_casablanca.py", line 284, in <module>
+    @dataclass
+     ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1275, in dataclass
+    return wrap(cls)
+           ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1265, in wrap
+    return _process_class(cls, init, repr, eq, order, unsafe_hash,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 983, in _process_class
+    and _is_type(type, cls, dataclasses, dataclasses.KW_ONLY,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 749, in _is_type
+    ns = sys.modules.get(cls.__module__).__dict__
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute '__dict__'. Did you mean: '__dir__'?
+2026-11-30 01:19:19,834  ERROR    Could not load scrape_event_organizers_casablanca.py
+Traceback (most recent call last):
+  File "C:\Users\osman\Desktop\money\app.py", line 438, in load_engine
+    spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\osman\Desktop\money\scrape_event_organizers_casablanca.py", line 284, in <module>
+    @dataclass
+     ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1275, in dataclass
+    return wrap(cls)
+           ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1265, in wrap
+    return _process_class(cls, init, repr, eq, order, unsafe_hash,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 983, in _process_class
+    and _is_type(type, cls, dataclasses, dataclasses.KW_ONLY,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 749, in _is_type
+    ns = sys.modules.get(cls.__module__).__dict__
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute '__dict__'. Did you mean: '__dir__'?
+2026-11-30 01:19:19,904  ERROR    Could not load scrape_insurance_brokers_casablanca.py
+Traceback (most recent call last):
+  File "C:\Users\osman\Desktop\money\app.py", line 438, in load_engine
+    spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\osman\Desktop\money\scrape_insurance_brokers_casablanca.py", line 284, in <module>
+    @dataclass
+     ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1275, in dataclass
+    return wrap(cls)
+           ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1265, in wrap
+    return _process_class(cls, init, repr, eq, order, unsafe_hash,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 983, in _process_class
+    and _is_type(type, cls, dataclasses, dataclasses.KW_ONLY,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 749, in _is_type
+    ns = sys.modules.get(cls.__module__).__dict__
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute '__dict__'. Did you mean: '__dir__'?
+2026-11-30 01:19:19,968  ERROR    Could not load scrape_interior_architects_casablanca.py
+Traceback (most recent call last):
+  File "C:\Users\osman\Desktop\money\app.py", line 438, in load_engine
+    spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\osman\Desktop\money\scrape_interior_architects_casablanca.py", line 284, in <module>
+    @dataclass
+     ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1275, in dataclass
+    return wrap(cls)
+           ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1265, in wrap
+    return _process_class(cls, init, repr, eq, order, unsafe_hash,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 983, in _process_class
+    and _is_type(type, cls, dataclasses, dataclasses.KW_ONLY,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 749, in _is_type
+    ns = sys.modules.get(cls.__module__).__dict__
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute '__dict__'. Did you mean: '__dir__'?
+2026-11-30 01:19:20,034  ERROR    Could not load scrape_lawyers_casablanca.py
+Traceback (most recent call last):
+  File "C:\Users\osman\Desktop\money\app.py", line 438, in load_engine
+    spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\osman\Desktop\money\scrape_lawyers_casablanca.py", line 284, in <module>
+    @dataclass
+     ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1275, in dataclass
+    return wrap(cls)
+           ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1265, in wrap
+    return _process_class(cls, init, repr, eq, order, unsafe_hash,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 983, in _process_class
+    and _is_type(type, cls, dataclasses, dataclasses.KW_ONLY,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 749, in _is_type
+    ns = sys.modules.get(cls.__module__).__dict__
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute '__dict__'. Did you mean: '__dir__'?
+2026-11-30 01:19:20,134  ERROR    Could not load scrape_movers_casablanca.py
+Traceback (most recent call last):
+  File "C:\Users\osman\Desktop\money\app.py", line 438, in load_engine
+    spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\osman\Desktop\money\scrape_movers_casablanca.py", line 284, in <module>
+    @dataclass
+     ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1275, in dataclass
+    return wrap(cls)
+           ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1265, in wrap
+    return _process_class(cls, init, repr, eq, order, unsafe_hash,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 983, in _process_class
+    and _is_type(type, cls, dataclasses, dataclasses.KW_ONLY,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 749, in _is_type
+    ns = sys.modules.get(cls.__module__).__dict__
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute '__dict__'. Did you mean: '__dir__'?
+2026-11-30 01:19:20,224  ERROR    Could not load scrape_plumbers_casablanca.py
+Traceback (most recent call last):
+  File "C:\Users\osman\Desktop\money\app.py", line 438, in load_engine
+    spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\osman\Desktop\money\scrape_plumbers_casablanca.py", line 284, in <module>
+    @dataclass
+     ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1275, in dataclass
+    return wrap(cls)
+           ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1265, in wrap
+    return _process_class(cls, init, repr, eq, order, unsafe_hash,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 983, in _process_class
+    and _is_type(type, cls, dataclasses, dataclasses.KW_ONLY,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 749, in _is_type
+    ns = sys.modules.get(cls.__module__).__dict__
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute '__dict__'. Did you mean: '__dir__'?
+2026-11-30 01:19:20,301  ERROR    Could not load scrape_real_estate_agencies_casablanca.py
+Traceback (most recent call last):
+  File "C:\Users\osman\Desktop\money\app.py", line 438, in load_engine
+    spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\osman\Desktop\money\scrape_real_estate_agencies_casablanca.py", line 284, in <module>
+    @dataclass
+     ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1275, in dataclass
+    return wrap(cls)
+           ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1265, in wrap
+    return _process_class(cls, init, repr, eq, order, unsafe_hash,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 983, in _process_class
+    and _is_type(type, cls, dataclasses, dataclasses.KW_ONLY,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 749, in _is_type
+    ns = sys.modules.get(cls.__module__).__dict__
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute '__dict__'. Did you mean: '__dir__'?
+2026-11-30 01:19:20,384  ERROR    Could not load scrape_restaurants_caterers_casablanca.py
+Traceback (most recent call last):
+  File "C:\Users\osman\Desktop\money\app.py", line 438, in load_engine
+    spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\osman\Desktop\money\scrape_restaurants_caterers_casablanca.py", line 284, in <module>
+    @dataclass
+     ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1275, in dataclass
+    return wrap(cls)
+           ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1265, in wrap
+    return _process_class(cls, init, repr, eq, order, unsafe_hash,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 983, in _process_class
+    and _is_type(type, cls, dataclasses, dataclasses.KW_ONLY,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 749, in _is_type
+    ns = sys.modules.get(cls.__module__).__dict__
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute '__dict__'. Did you mean: '__dir__'?
+2026-11-30 01:19:20,471  ERROR    Could not load scrape_security_companies_casablanca.py
+Traceback (most recent call last):
+  File "C:\Users\osman\Desktop\money\app.py", line 438, in load_engine
+    spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\osman\Desktop\money\scrape_security_companies_casablanca.py", line 284, in <module>
+    @dataclass
+     ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1275, in dataclass
+    return wrap(cls)
+           ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1265, in wrap
+    return _process_class(cls, init, repr, eq, order, unsafe_hash,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 983, in _process_class
+    and _is_type(type, cls, dataclasses, dataclasses.KW_ONLY,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 749, in _is_type
+    ns = sys.modules.get(cls.__module__).__dict__
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute '__dict__'. Did you mean: '__dir__'?
+2026-11-30 01:19:20,550  ERROR    Could not load scrape_temp_agencies_casablanca.py
+Traceback (most recent call last):
+  File "C:\Users\osman\Desktop\money\app.py", line 438, in load_engine
+    spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\osman\Desktop\money\scrape_temp_agencies_casablanca.py", line 284, in <module>
+    @dataclass
+     ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1275, in dataclass
+    return wrap(cls)
+           ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1265, in wrap
+    return _process_class(cls, init, repr, eq, order, unsafe_hash,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 983, in _process_class
+    and _is_type(type, cls, dataclasses, dataclasses.KW_ONLY,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 749, in _is_type
+    ns = sys.modules.get(cls.__module__).__dict__
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute '__dict__'. Did you mean: '__dir__'?
+2026-11-30 01:19:20,634  ERROR    Could not load scrape_travel_agencies_casablanca.py
+Traceback (most recent call last):
+  File "C:\Users\osman\Desktop\money\app.py", line 438, in load_engine
+    spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\osman\Desktop\money\scrape_travel_agencies_casablanca.py", line 284, in <module>
+    @dataclass
+     ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1275, in dataclass
+    return wrap(cls)
+           ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1265, in wrap
+    return _process_class(cls, init, repr, eq, order, unsafe_hash,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 983, in _process_class
+    and _is_type(type, cls, dataclasses, dataclasses.KW_ONLY,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 749, in _is_type
+    ns = sys.modules.get(cls.__module__).__dict__
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute '__dict__'. Did you mean: '__dir__'?
+2026-11-30 01:19:20,718  ERROR    Could not load scrape_web_development_casablanca.py
+Traceback (most recent call last):
+  File "C:\Users\osman\Desktop\money\app.py", line 438, in load_engine
+    spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\osman\Desktop\money\scrape_web_development_casablanca.py", line 284, in <module>
+    @dataclass
+     ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1275, in dataclass
+    return wrap(cls)
+           ^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 1265, in wrap
+    return _process_class(cls, init, repr, eq, order, unsafe_hash,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 983, in _process_class
+    and _is_type(type, cls, dataclasses, dataclasses.KW_ONLY,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osman\AppData\Local\Programs\Python\Python312\Lib\dataclasses.py", line 749, in _is_type
+    ns = sys.modules.get(cls.__module__).__dict__
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute '__dict__'. Did you mean: '__dir__'?
+2026-11-30 01:19:20,718  INFO     Started on http://127.0.0.1:8765
+2026-11-30 01:19:21,415  INFO     [7e7983a06f6a] New search: Dentists in Lyon, France (OpenStreetMap, max 100)
+2026-11-30 01:19:21,415  INFO     [7e7983a06f6a] Finding "Lyon, France" on the map ...
+2026-11-30 01:19:22,769  INFO     [7e7983a06f6a] Found: Lyon, Métropole de Lyon, Rhône, Auvergne-Rhône-Alpes, Metropolitan France, France
+2026-11-30 01:19:22,769  INFO     [7e7983a06f6a] Asking OpenStreetMap for dentists (this can take up to a minute) ...
+2026-11-30 01:20:04,054  INFO     [7e7983a06f6a] 32 places received.
+2026-11-30 01:20:04,200  INFO     [7e7983a06f6a] Saved 32 businesses to C:\Users\osman\Desktop\money\output\dentists_lyon_france_2026-11-30.xlsx
+2026-11-30 01:20:05,165  INFO     [2e15baf261c2] New search: Car rental in Dubai (OpenStreetMap, max 50)
+2026-11-30 01:20:05,165  INFO     [2e15baf261c2] Finding "Dubai" on the map ...
+2026-11-30 01:20:05,765  INFO     [2e15baf261c2] Found: Dubai, Dubai Emirate, United Arab Emirates
+2026-11-30 01:20:05,765  INFO     [2e15baf261c2] Asking OpenStreetMap for car rental (this can take up to a minute) ...
+2026-11-30 01:21:08,393  INFO     [2e15baf261c2] 50 places received.
+2026-11-30 01:21:08,410  INFO     [2e15baf261c2] Email search skipped: it needs the scrape_..._casablanca.py files next to app.py.
+2026-11-30 01:21:08,477  INFO     [2e15baf261c2] Saved 49 businesses to C:\Users\osman\Desktop\money\output\car_rental_dubai_2026-11-30.xlsx
+2026-11-30 01:21:09,913  INFO     [fde9cb09614a] New search: Lawyers in Rabat (kerix.net, max 3)
+2026-11-30 01:21:09,913  INFO     [fde9cb09614a] The Morocco source needs the scrape_..._casablanca.py files in the same folder as app.py.
+2026-11-30 01:21:09,957  INFO     [fde9cb09614a] No business with contact details was found, so no file was created.
+2026-11-30 01:21:09,957  INFO     [41ba9c80d530] New search: Cafes in zzzqqq nowhere (OpenStreetMap, max 10)
+2026-11-30 01:21:09,974  INFO     [41ba9c80d530] Finding "zzzqqq nowhere" on the map ...
+2026-11-30 01:21:10,091  INFO     [41ba9c80d530] "zzzqqq nowhere" was not found on the map. Check the spelling, or add the country (for example "Lyon, France").
+2026-11-30 01:21:10,107  INFO     [41ba9c80d530] No business with contact details was found, so no file was created.
+2026-11-30 01:21:55,825  INFO     Started on http://127.0.0.1:8765
+2026-11-30 01:21:58,918  INFO     [744cd6d41e1b] New search: Lawyers in Rabat (kerix.net, max 3)
+2026-11-30 01:21:58,918  INFO     [744cd6d41e1b] Checking the directory's robots.txt rules ...
+2026-11-30 01:21:59,716  INFO     [744cd6d41e1b] OK - reading these pages is allowed.
+2026-11-30 01:22:04,726  INFO     [744cd6d41e1b] Page 1 - 3 listings
+2026-11-30 01:22:07,807  INFO     [744cd6d41e1b] [  1] MAÎTRE LAILA TOUHAMI KADIRI | phone: yes | email: no | website: no
+2026-11-30 01:22:10,720  INFO     [744cd6d41e1b] [  2] WESTFIELD MOROCCO | phone: yes | email: no | website: no
+2026-11-30 01:22:13,919  INFO     [744cd6d41e1b] [  3] BDO AUDIT TAX AND ADVISORY | phone: yes | email: no | website: no
+2026-11-30 01:22:13,919  INFO     [744cd6d41e1b] No further page - the whole list has been read.
+2026-11-30 01:22:14,032  INFO     [744cd6d41e1b] Saved 3 businesses to C:\Users\osman\Desktop\money\output\lawyers_rabat_2026-11-30.xlsx
+2026-11-30 01:22:15,511  INFO     [5443686cf809] New search: Plumbers in Barcelona (OpenStreetMap, max 40)
+2026-11-30 01:22:15,511  INFO     [5443686cf809] Finding "Barcelona" on the map ...
+2026-11-30 01:22:16,764  INFO     [5443686cf809] Found: Barcelona, Barcelonais, Barcelone, Catalonia, Spain
+2026-11-30 01:22:16,764  INFO     [5443686cf809] Asking OpenStreetMap for plumbers (this can take up to a minute) ...
+2026-11-30 01:22:17,499  WARNING  Overpass https://overpass-api.de/api/interpreter answered HTTP 502
+2026-11-30 01:22:17,499  INFO     [5443686cf809] Map server busy (HTTP 502), trying again ...
+2026-11-30 01:24:18,576  INFO     [5443686cf809] 2 places received.
+2026-11-30 01:24:18,576  INFO     [5443686cf809] Stopped. Keeping what was found so far.
+2026-11-30 01:24:18,593  INFO     [5443686cf809] No business with contact details was found, so no file was created.
+2026-11-30 01:24:18,942  INFO     [3e052b553cdb] New search: Cafes in zzzqqq nowhere (OpenStreetMap, max 10)
+2026-11-30 01:24:18,942  INFO     [3e052b553cdb] Finding "zzzqqq nowhere" on the map ...
+2026-11-30 01:24:19,072  INFO     [3e052b553cdb] "zzzqqq nowhere" was not found on the map. Check the spelling, or add the country (for example "Lyon, France").
+2026-11-30 01:24:53,949  INFO     Started on http://127.0.0.1:8765
+2026-11-30 01:24:56,811  INFO     [79653ffd5a64] New search: Car rental in Lisbon, Portugal (OpenStreetMap, max 12)
+2026-11-30 01:24:56,811  INFO     [79653ffd5a64] Finding "Lisbon, Portugal" on the map ...
+2026-11-30 01:24:57,743  INFO     [79653ffd5a64] Found: Lisbon, Portugal
+2026-11-30 01:24:57,743  INFO     [79653ffd5a64] Asking OpenStreetMap for car rental (this can take up to a minute) ...
+2026-11-30 01:24:58,546  WARNING  Overpass https://overpass-api.de/api/interpreter answered HTTP 502
+2026-11-30 01:24:58,546  INFO     [79653ffd5a64] Map server busy (HTTP 502), trying again ...
+2026-11-30 01:25:35,736  WARNING  Overpass https://overpass.kumi.systems/api/interpreter answered HTTP 504
+2026-11-30 01:25:35,736  INFO     [79653ffd5a64] Map server busy (HTTP 504), trying again ...
+2026-11-30 01:26:13,775  INFO     [79653ffd5a64] 12 places received.
+2026-11-30 01:26:13,789  INFO     [79653ffd5a64] Looking for emails on 6 company websites (2-3 s each, press Stop to skip) ...
+2026-11-30 01:26:22,299  INFO     [79653ffd5a64] [1/6] Ayvens - email: not found
+2026-11-30 01:26:31,907  INFO     [79653ffd5a64] [2/6] Movida Rent A Car - email: not found
+2026-11-30 01:26:38,862  INFO     [79653ffd5a64] [3/6] Sixt - email: reservations@sixt.pt
+2026-11-30 01:26:45,471  INFO     [79653ffd5a64] [4/6] Europcar - email: not found
+2026-11-30 01:26:46,251  WARNING  Network problem (try 1/1) for https://www.luxrent.pt/robots.txt: HTTPSConnectionPool(host='www.luxrent.pt', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.luxrent.pt'. (_ssl.c:1010)")))
+2026-11-30 01:26:46,251  WARNING  Gave up on https://www.luxrent.pt/robots.txt after 1 tries (last status 0)
+2026-11-30 01:26:46,251  WARNING  robots.txt of https://www.luxrent.pt unavailable (status 0): site treated as off-limits
+2026-11-30 01:26:46,251  INFO     Email search skipped (robots.txt or site unreachable): https://www.luxrent.pt/
+2026-11-30 01:26:46,251  INFO     [79653ffd5a64] [5/6] Luxrent - email: not found
+2026-11-30 01:26:50,363  INFO     [79653ffd5a64] [6/6] Goldcar - email: not found
+2026-11-30 01:26:50,446  INFO     [79653ffd5a64] Saved 11 businesses to C:\Users\osman\Desktop\money\output\car_rental_lisbon_portugal_2026-11-30.xlsx
+2026-11-30 01:32:13,485  INFO     Started on http://127.0.0.1:8765
+2026-11-30 01:32:35,312  INFO     [c442e104d47b] New search: Car dealers in paris (OpenStreetMap, max 300)
+2026-11-30 01:32:35,312  INFO     [c442e104d47b] Finding "paris" on the map ...
+2026-11-30 01:32:36,746  INFO     [c442e104d47b] Found: Paris, Ile-de-France, Metropolitan France, France
+2026-11-30 01:32:36,746  INFO     [c442e104d47b] Asking OpenStreetMap for car dealers (this can take up to a minute) ...
+2026-11-30 01:33:22,425  INFO     [c442e104d47b] 56 places received.
+2026-11-30 01:33:22,525  INFO     [c442e104d47b] Saved 56 businesses to C:\Users\osman\Desktop\money\output\car_dealers_paris_2026-11-30.xlsx
+2026-11-30 01:34:26,951  INFO     [ce4c158f878d] New search: Car rental in paris (OpenStreetMap, max 300)
+2026-11-30 01:34:26,952  INFO     [ce4c158f878d] Finding "paris" on the map ...
+2026-11-30 01:34:26,984  INFO     [ce4c158f878d] Found: Paris, Ile-de-France, Metropolitan France, France
+2026-11-30 01:34:26,984  INFO     [ce4c158f878d] Asking OpenStreetMap for car rental (this can take up to a minute) ...
+2026-11-30 01:35:16,626  INFO     [ce4c158f878d] 52 places received.
+2026-11-30 01:35:16,692  INFO     [ce4c158f878d] Saved 42 businesses to C:\Users\osman\Desktop\money\output\car_rental_paris_2026-11-30.xlsx
+2026-11-30 01:37:34,709  INFO     [a90b4f33770b] New search: Dentists in monterial (OpenStreetMap, max 300)
+2026-11-30 01:37:34,709  INFO     [a90b4f33770b] Finding "monterial" on the map ...
+2026-11-30 01:37:34,784  INFO     [a90b4f33770b] "monterial" was not found on the map. Check the spelling, or add the country (for example "Lyon, France").
+2026-11-30 01:37:46,205  INFO     [e80a6ef04116] New search: Dentists in new work (OpenStreetMap, max 300)
+2026-11-30 01:37:46,207  INFO     [e80a6ef04116] Finding "new work" on the map ...
+2026-11-30 01:37:46,386  INFO     [e80a6ef04116] Found: New Work, Hofwiesenstrasse, Oerlikon, Kreis 11, Zurich, District Zurich, Zurich, 8050, Switzerland
+2026-11-30 01:37:46,386  INFO     [e80a6ef04116] Asking OpenStreetMap for dentists (this can take up to a minute) ...
+2026-11-30 01:38:43,038  INFO     [e80a6ef04116] 55 places received.
+2026-11-30 01:38:43,204  INFO     [e80a6ef04116] Saved 54 businesses to C:\Users\osman\Desktop\money\output\dentists_new_work_2026-11-30.xlsx
+2026-11-30 01:40:24,569  INFO     Started on http://127.0.0.1:8766
+2026-11-30 01:40:25,215  INFO     [4e031fa32aa1] New search: Dentists in New York, USA (OpenStreetMap, max 200)
+2026-11-30 01:40:25,215  INFO     [4e031fa32aa1] Finding "New York, USA" on the map ...
+2026-11-30 01:40:25,669  INFO     [4e031fa32aa1] Found: New York, United States
+2026-11-30 01:40:25,686  INFO     [4e031fa32aa1] Asking OpenStreetMap for dentists (this can take up to a minute) ...
+2026-11-30 01:40:26,489  WARNING  Overpass https://overpass-api.de/api/interpreter answered HTTP 502
+2026-11-30 01:40:26,489  INFO     [4e031fa32aa1] Map server busy (HTTP 502), trying again ...
+2026-11-30 01:41:07,403  INFO     [4e031fa32aa1] 200 places received.
+2026-11-30 01:41:07,503  INFO     [4e031fa32aa1] Saved 198 businesses to C:\Users\osman\Desktop\money\output\dentists_new_york_usa_2026-11-30.xlsx
+2026-11-30 01:41:09,323  INFO     [25e510a5de0e] New search: Car rental in Toronto, Canada (OpenStreetMap, max 200)
+2026-11-30 01:41:09,323  INFO     [25e510a5de0e] Finding "Toronto, Canada" on the map ...
+2026-11-30 01:41:09,602  INFO     [25e510a5de0e] Found: Toronto, Ontario, Canada
+2026-11-30 01:41:09,602  INFO     [25e510a5de0e] Asking OpenStreetMap for car rental (this can take up to a minute) ...
+2026-11-30 01:41:56,501  INFO     [25e510a5de0e] 13 places received.
+2026-11-30 01:41:56,614  INFO     [25e510a5de0e] Saved 13 businesses to C:\Users\osman\Desktop\money\output\car_rental_toronto_canada_2026-11-30.xlsx
+2026-11-30 01:42:54,174  INFO     Started on http://127.0.0.1:8765
+2026-11-30 01:43:02,956  INFO     [bf96ded5ca78] New search: Accountants in new work (OpenStreetMap, max 300)
+2026-11-30 01:43:02,957  INFO     [bf96ded5ca78] Finding "new work" on the map ...
+2026-11-30 01:43:03,703  INFO     [bf96ded5ca78] Found: New Work, Hofwiesenstrasse, Oerlikon, Kreis 11, Zurich, District Zurich, Zurich, 8050, Switzerland
+2026-11-30 01:43:03,703  INFO     [bf96ded5ca78] Asking OpenStreetMap for accountants (this can take up to a minute) ...
+2026-11-30 01:43:04,524  WARNING  Overpass https://overpass-api.de/api/interpreter answered HTTP 502
+2026-11-30 01:43:04,524  INFO     [bf96ded5ca78] Map server busy (HTTP 502), trying again ...
+2026-11-30 01:43:25,377  INFO     [bf96ded5ca78] 5 places received.
+2026-11-30 01:43:25,477  INFO     [bf96ded5ca78] Saved 5 businesses to C:\Users\osman\Desktop\money\output\accountants_new_work_2026-11-30.xlsx
+2026-11-30 01:44:00,264  INFO     [a386805f0f3c] New search: Accountants in New York (OpenStreetMap, max 300)
+2026-11-30 01:44:00,265  INFO     [a386805f0f3c] Finding "New York" on the map ...
+2026-11-30 01:44:00,636  INFO     [a386805f0f3c] Found: New York, United States
+2026-11-30 01:44:00,636  INFO     [a386805f0f3c] Asking OpenStreetMap for accountants (this can take up to a minute) ...
+2026-11-30 01:44:39,309  INFO     [a386805f0f3c] 94 places received.
+2026-11-30 01:44:39,391  INFO     [a386805f0f3c] Saved 93 businesses to C:\Users\osman\Desktop\money\output\accountants_new_york_2026-11-30.xlsx
+2026-11-30 01:44:57,314  INFO     [40b9b4810bd4] New search: Dentists in New York (OpenStreetMap, max 300)
+2026-11-30 01:44:57,315  INFO     [40b9b4810bd4] Finding "New York" on the map ...
+2026-11-30 01:44:57,354  INFO     [40b9b4810bd4] Found: New York, United States
+2026-11-30 01:44:57,354  INFO     [40b9b4810bd4] Asking OpenStreetMap for dentists (this can take up to a minute) ...
+2026-11-30 01:45:45,781  INFO     [40b9b4810bd4] 300 places received.
+2026-11-30 01:45:45,948  INFO     [40b9b4810bd4] Saved 298 businesses to C:\Users\osman\Desktop\money\output\dentists_new_york_2026-11-30.xlsx
+2026-11-30 01:53:42,615  INFO     Started on http://127.0.0.1:8765
+2026-11-30 01:54:17,878  INFO     [686e2070bbf9] New search: Dentists in Boston, USA (OpenStreetMap, max 300)
+2026-11-30 01:54:17,878  INFO     [686e2070bbf9] Finding "Boston, USA" on the map ...
+2026-11-30 01:54:19,059  INFO     [686e2070bbf9] Found: Boston, Suffolk County, Massachusetts, United States
+2026-11-30 01:54:19,059  INFO     [686e2070bbf9] Asking OpenStreetMap for dentists (this can take up to a minute) ...
+2026-11-30 01:54:19,905  WARNING  Overpass https://overpass-api.de/api/interpreter answered HTTP 502
+2026-11-30 01:54:19,905  INFO     [686e2070bbf9] Map server busy (HTTP 502), trying again ...
+2026-11-30 01:55:04,857  WARNING  Overpass https://maps.mail.ru/osm/tools/overpass/api/interpreter answered HTTP 504
+2026-11-30 01:55:04,858  INFO     [686e2070bbf9] Map server busy (HTTP 504), trying again ...
+2026-11-30 01:55:44,927  INFO     [686e2070bbf9] 26 places received.
+2026-11-30 01:55:45,907  INFO     [686e2070bbf9] Saved 26 businesses to C:\Users\osman\Desktop\money\output\dentists_boston_usa_2026-11-30.xlsx
+2026-11-30 01:57:28,987  INFO     Started on http://127.0.0.1:8765
+2026-11-30 01:58:21,930  INFO     [1e8346797f44] New search: Architects in Marrakech (kerix.net, max 4)
+2026-11-30 01:58:21,930  INFO     [1e8346797f44] Checking the directory's robots.txt rules ...
+2026-11-30 01:58:23,177  INFO     [1e8346797f44] OK - reading these pages is allowed.
+2026-11-30 01:58:27,722  INFO     [1e8346797f44] Page 1 - 2 listings
+2026-11-30 01:58:29,943  INFO     [1e8346797f44] [  1] MOUYAL ELIE (ARCHITECTE) | phone: yes | email: no | website: no
+2026-11-30 01:58:32,628  INFO     [1e8346797f44] [  2] ABA ARCHITECTES (agence berdai architecture) | phone: yes | email: no | website: no
+2026-11-30 01:58:32,628  INFO     [1e8346797f44] No further page - the whole list has been read.
+2026-11-30 01:58:32,827  INFO     [1e8346797f44] Saved 2 businesses to C:\Users\osman\Desktop\money\output\architects_marrakech_2026-11-30.xlsx
+2026-11-30 02:32:53,031  INFO     Started on http://127.0.0.1:8765
+2026-11-30 02:33:26,472  INFO     [9f27ce73338e] New search: Real estate agencies in New York (OpenStreetMap, max 300)
+2026-11-30 02:33:26,510  INFO     [9f27ce73338e] Finding "New York" on the map ...
+2026-11-30 02:33:27,807  INFO     [9f27ce73338e] Found: New York, United States
+2026-11-30 02:33:27,807  INFO     [9f27ce73338e] Asking OpenStreetMap for real estate agencies (this can take up to a minute) ...
+2026-11-30 20:00:33,076  INFO     Started on http://127.0.0.1:8765
+2026-11-30 20:03:02,900  INFO     [ce948b1ed760] New search: Real estate agencies in New York (OpenStreetMap, max 300)
+2026-11-30 20:03:02,900  INFO     [ce948b1ed760] Finding "New York" on the map ...
+2026-11-30 20:03:02,946  WARNING  Place search failed: HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=New+York&format=jsonv2&limit=5&addressdetails=1 (Caused by NameResolutionError("HTTPSConnection(host='nominatim.openstreetmap.org', port=443): Failed to resolve 'nominatim.openstreetmap.org' ([Errno 11001] getaddrinfo failed)"))
+2026-11-30 20:03:02,946  INFO     [ce948b1ed760] The map server could not be reached. Check your internet connection and try again.
+2026-11-30 20:03:53,908  INFO     [7c579d1eae8a] New search: Real estate agencies in New York (OpenStreetMap, max 300)
+2026-11-30 20:03:53,908  INFO     [7c579d1eae8a] Finding "New York" on the map ...
+2026-11-30 20:03:55,407  INFO     [7c579d1eae8a] Found: New York, United States
+2026-11-30 20:03:55,407  INFO     [7c579d1eae8a] Asking OpenStreetMap for real estate agencies (this can take up to a minute) ...
+2026-11-30 20:04:47,245  INFO     [7c579d1eae8a] 229 places received.
+2026-11-30 20:04:47,828  INFO     [7c579d1eae8a] Saved 227 businesses to C:\Users\osman\Desktop\money\output\real_estate_agencies_new_york_2026-11-30.xlsx
+2026-11-30 20:05:56,697  INFO     [0324385e95c4] New search: Real estate agencies in montreal (OpenStreetMap, max 300)
+2026-11-30 20:05:56,697  INFO     [0324385e95c4] Finding "montreal" on the map ...
+2026-11-30 20:05:56,968  INFO     [0324385e95c4] Found: Montreal, Urban agglomeration of Montreal, Montreal (administrative region), Quebec, Canada
+2026-11-30 20:05:56,968  INFO     [0324385e95c4] Asking OpenStreetMap for real estate agencies (this can take up to a minute) ...
+2026-11-30 20:06:52,433  INFO     [0324385e95c4] 14 places received.
+2026-11-30 20:06:52,549  INFO     [0324385e95c4] Saved 14 businesses to C:\Users\osman\Desktop\money\output\real_estate_agencies_montreal_2026-11-30.xlsx

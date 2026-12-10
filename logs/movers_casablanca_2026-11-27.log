@@ -1,0 +1,46 @@
+2026-11-27 00:26:32,108  INFO     ======================================================================
+2026-11-27 00:26:32,108  INFO     Moving companies in Casablanca  -  source: kerix.net
+2026-11-27 00:26:32,109  INFO     Up to 15 page(s)  |  2-3 s pause between requests
+2026-11-27 00:26:32,109  INFO     Press Ctrl+C at any time to stop: what was collected is still saved.
+2026-11-27 00:26:32,109  INFO     ======================================================================
+2026-11-27 00:26:32,109  INFO     Checking the directory's robots.txt rules ...
+2026-11-27 00:26:33,179  INFO     OK - reading these pages is allowed.
+2026-11-27 00:26:37,817  INFO     Page 1 - 18 listings
+2026-11-27 00:27:06,587  WARNING  Network problem (try 1/1) for https://www.atelier19.ma/robots.txt: HTTPSConnectionPool(host='www.atelier19.ma', port=443): Read timed out. (read timeout=25)
+2026-11-27 00:27:06,587  WARNING  Gave up on https://www.atelier19.ma/robots.txt after 1 tries (last status 0)
+2026-11-27 00:27:06,587  WARNING  robots.txt of https://www.atelier19.ma unavailable (status 0): site treated as off-limits
+2026-11-27 00:27:06,588  INFO     Email search skipped (robots.txt or site unreachable): https://www.atelier19.ma
+2026-11-27 00:27:06,588  INFO     [  1] ATELIER 19 | phone: yes | email: no | website: yes
+2026-11-27 00:27:07,106  INFO     [  2] ZARA TRANS MAROC | phone: yes | email: no | website: no
+2026-11-27 00:27:09,950  INFO     [  3] SAHARA DÉMÉNAGEMENT | phone: yes | email: no | website: no
+2026-11-27 00:27:13,051  INFO     [  4] GOLDEN INTER SERVICES | phone: yes | email: no | website: no
+2026-11-27 00:27:16,259  INFO     [  5] EXLINKS | phone: yes | email: no | website: no
+2026-11-27 00:27:19,707  INFO     [  6] MON DÉMÉNAGEUR | phone: yes | email: no | website: no
+2026-11-27 00:27:22,150  INFO     [  7] AFFRETCO | phone: yes | email: no | website: no
+2026-11-27 00:27:25,333  INFO     [  8] EUROTRANS-MAROC | phone: yes | email: no | website: no
+2026-11-27 00:27:28,223  INFO     [  9] LC MAROC (logistique cargo maroc) | phone: yes | email: no | website: no
+2026-11-27 00:27:31,342  INFO     [ 10] LDTM | phone: yes | email: no | website: no
+2026-11-27 00:27:34,629  INFO     [ 11] AGS MAROC | phone: yes | email: no | website: no
+2026-11-27 00:27:38,000  INFO     [ 12] SABEILY TRAVAUX | phone: yes | email: no | website: no
+2026-11-27 00:27:40,511  INFO     [ 13] ERA MAROC (executive relocations africa) | phone: yes | email: no | website: no
+2026-11-27 00:27:43,268  INFO     [ 14] EUROMOVE | phone: yes | email: no | website: no
+2026-11-27 00:27:46,002  INFO     [ 15] SVM (sté vedette maroc) | phone: yes | email: no | website: no
+2026-11-27 00:27:48,517  INFO     [ 16] MENARA DÉMÉNAGEMENT | phone: yes | email: no | website: no
+2026-11-27 00:27:51,135  INFO     [ 17] WONMOOV | phone: yes | email: no | website: no
+2026-11-27 00:27:54,005  INFO     [ 18] DÉMÉNAGEMENTS PARLANTI | phone: yes | email: no | website: no
+2026-11-27 00:27:54,006  INFO     No further page - the whole list has been read.
+2026-11-27 00:27:54,086  INFO     ----------------------------------------------------------------------
+2026-11-27 00:27:54,086  INFO     Listings looked at      : 18
+2026-11-27 00:27:54,087  INFO     Not in Casablanca       : 0
+2026-11-27 00:27:54,087  INFO     Pages that failed       : 0
+2026-11-27 00:27:54,087  INFO     Empty rows removed      : 0
+2026-11-27 00:27:54,087  INFO     Duplicates removed      : 0
+2026-11-27 00:27:54,089  INFO     Businesses saved        : 18  (with phone: 18, with email: 0, with website: 1)
+2026-11-27 00:27:54,089  INFO     Time taken              : 1 min 21 s
+2026-11-27 00:27:54,089  INFO     Excel file              : C:\Users\osman\Desktop\money\output\movers_casablanca_2026-11-27.xlsx
+2026-11-27 00:27:54,089  INFO     Log file                : C:\Users\osman\Desktop\money\logs\movers_casablanca_2026-11-27.log
+2026-11-27 00:27:54,089  INFO     ----------------------------------------------------------------------
+2026-11-27 00:40:31,639  INFO     PASS   Test 1 - phone numbers are normalised
+2026-11-27 00:40:31,670  INFO     PASS   Test 2 - directory pages are read correctly
+2026-11-27 00:40:31,685  INFO     PASS   Test 3 - duplicates and empty rows are removed
+2026-11-27 00:40:31,685  INFO     ALL 3 TESTS PASSED

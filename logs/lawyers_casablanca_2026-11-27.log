@@ -1,0 +1,4 @@
+2026-11-27 00:40:27,284  INFO     PASS   Test 1 - phone numbers are normalised
+2026-11-27 00:40:27,310  INFO     PASS   Test 2 - directory pages are read correctly
+2026-11-27 00:40:27,325  INFO     PASS   Test 3 - duplicates and empty rows are removed
+2026-11-27 00:40:27,326  INFO     ALL 3 TESTS PASSED

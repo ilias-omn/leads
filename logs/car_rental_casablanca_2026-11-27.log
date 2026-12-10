@@ -1,0 +1,53 @@
+2026-11-27 00:33:27,910  INFO     ======================================================================
+2026-11-27 00:33:27,911  INFO     Car rental agencies in Casablanca  -  source: kerix.net
+2026-11-27 00:33:27,911  INFO     Up to 15 page(s)  |  2-3 s pause between requests
+2026-11-27 00:33:27,911  INFO     Press Ctrl+C at any time to stop: what was collected is still saved.
+2026-11-27 00:33:27,912  INFO     ======================================================================
+2026-11-27 00:33:27,912  INFO     Checking the directory's robots.txt rules ...
+2026-11-27 00:33:28,610  INFO     OK - reading these pages is allowed.
+2026-11-27 00:33:32,454  INFO     Page 1 - 20 listings
+2026-11-27 00:33:34,812  INFO     [  1] ROAD RUNNER RENTALS | phone: yes | email: no | website: no
+2026-11-27 00:33:37,965  INFO     [  2] ALFANOUS CAR | phone: yes | email: no | website: no
+2026-11-27 00:33:41,329  INFO     [  3] 1SERVICE CAR | phone: yes | email: no | website: no
+2026-11-27 00:33:44,399  INFO     [  4] EXCELLENCE VIP | phone: yes | email: no | website: no
+2026-11-27 00:33:46,915  INFO     [  5] ASTERIA CAR LUXURY | phone: yes | email: no | website: no
+2026-11-27 00:33:49,648  INFO     [  6] RIFAI AUTO | phone: yes | email: no | website: no
+2026-11-27 00:33:52,314  INFO     [  7] LA MAROCAINE CAR | phone: yes | email: no | website: no
+2026-11-27 00:33:55,737  INFO     [  8] SCAL AVIS (société chérifienne d'auto location) | phone: yes | email: no | website: no
+2026-11-27 00:33:58,581  INFO     [  9] SIXT MAROC | phone: yes | email: no | website: no
+2026-11-27 00:34:01,612  INFO     [ 10] GOLDEN KEYS CAR | phone: yes | email: no | website: no
+2026-11-27 00:34:04,683  INFO     [ 11] ZCAR | phone: yes | email: no | website: no
+2026-11-27 00:34:07,355  INFO     [ 12] PERFECT RENT | phone: yes | email: no | website: no
+2026-11-27 00:34:10,152  INFO     [ 13] BUDGET (locasom) | phone: yes | email: no | website: no
+2026-11-27 00:34:13,092  INFO     [ 14] BARI CAR | phone: yes | email: no | website: no
+2026-11-27 00:34:16,104  INFO     [ 15] G.D.S. (général dynamic services) | phone: yes | email: no | website: no
+2026-11-27 00:34:19,029  INFO     [ 16] CHAABI LLD | phone: yes | email: no | website: no
+2026-11-27 00:34:21,466  INFO     [ 17] APPEL TAXI | phone: yes | email: no | website: no
+2026-11-27 00:34:23,861  INFO     [ 18] LUMINA DRIVE | phone: yes | email: no | website: no
+2026-11-27 00:34:27,112  INFO     [ 19] GUERILLA RENT | phone: yes | email: no | website: no
+2026-11-27 00:34:30,882  INFO     [ 20] MARLOC | phone: yes | email: no | website: no
+2026-11-27 00:34:34,725  INFO     Page 2 - 8 listings
+2026-11-27 00:34:38,129  INFO     [ 21] LOCAMA | phone: yes | email: no | website: no
+2026-11-27 00:34:40,997  INFO     [ 22] LAMYACARS (mel luxury) | phone: yes | email: no | website: no
+2026-11-27 00:34:43,653  INFO     [ 23] DAWN TOURS | phone: yes | email: no | website: no
+2026-11-27 00:34:46,919  INFO     [ 24] LUDWIG CAR | phone: yes | email: no | website: no
+2026-11-27 00:34:49,687  INFO     [ 25] R7 RENT CAR | phone: yes | email: no | website: no
+2026-11-27 00:34:51,989  INFO     [ 26] LEADER LOCATION 3LD | phone: yes | email: no | website: no
+2026-11-27 00:34:54,547  INFO     [ 27] RENAISSANCE CAR | phone: yes | email: no | website: no
+2026-11-27 00:34:57,403  INFO     [ 28] ATLAS LLD | phone: yes | email: no | website: no
+2026-11-27 00:34:57,407  INFO     No further page - the whole list has been read.
+2026-11-27 00:34:57,487  INFO     ----------------------------------------------------------------------
+2026-11-27 00:34:57,488  INFO     Listings looked at      : 28
+2026-11-27 00:34:57,489  INFO     Not in Casablanca       : 0
+2026-11-27 00:34:57,490  INFO     Pages that failed       : 0
+2026-11-27 00:34:57,491  INFO     Empty rows removed      : 0
+2026-11-27 00:34:57,492  INFO     Duplicates removed      : 0
+2026-11-27 00:34:57,494  INFO     Businesses saved        : 28  (with phone: 28, with email: 0, with website: 0)
+2026-11-27 00:34:57,495  INFO     Time taken              : 1 min 29 s
+2026-11-27 00:34:57,496  INFO     Excel file              : C:\Users\osman\Desktop\money\output\car_rental_casablanca_2026-11-27.xlsx
+2026-11-27 00:34:57,496  INFO     Log file                : C:\Users\osman\Desktop\money\logs\car_rental_casablanca_2026-11-27.log
+2026-11-27 00:34:57,497  INFO     ----------------------------------------------------------------------
+2026-11-27 00:39:52,938  INFO     PASS   Test 1 - phone numbers are normalised
+2026-11-27 00:39:52,962  INFO     PASS   Test 2 - directory pages are read correctly
+2026-11-27 00:39:52,978  INFO     PASS   Test 3 - duplicates and empty rows are removed
+2026-11-27 00:39:52,978  INFO     ALL 3 TESTS PASSED

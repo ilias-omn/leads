@@ -1,0 +1,39 @@
+2026-12-02 17:24:00,981  INFO     Started on http://127.0.0.1:8765
+2026-12-02 17:24:51,815  INFO     [b4ca8193ca44] New search: Accountants in New York (OpenStreetMap, max 300)
+2026-12-02 17:24:51,863  INFO     [b4ca8193ca44] Finding "New York" on the map ...
+2026-12-02 17:24:58,353  INFO     [b4ca8193ca44] Found: New York, United States
+2026-12-02 17:24:58,353  INFO     [b4ca8193ca44] Stopped. Keeping what was found so far.
+2026-12-02 17:24:59,045  INFO     [b4ca8193ca44] No business with contact details was found, so no file was created.
+2026-12-02 17:25:17,533  INFO     [34f25859115d] New search: Moving companies in New York (OpenStreetMap, max 300)
+2026-12-02 17:25:17,549  INFO     [34f25859115d] Finding "New York" on the map ...
+2026-12-02 17:25:17,588  INFO     [34f25859115d] Found: New York, United States
+2026-12-02 17:25:17,589  INFO     [34f25859115d] Asking OpenStreetMap for moving companies (this can take up to a minute) ...
+2026-12-02 17:26:01,680  INFO     [34f25859115d] 14 places received.
+2026-12-02 17:26:03,744  INFO     [34f25859115d] Saved 14 businesses to C:\Users\osman\Desktop\money\output\moving_companies_new_york_2026-12-02.xlsx
+2026-12-02 17:38:53,970  INFO     [319f9c7a4d5b] New search: Car rental in New York (OpenStreetMap, max 300)
+2026-12-02 17:38:53,989  INFO     [319f9c7a4d5b] Finding "New York" on the map ...
+2026-12-02 17:38:58,265  INFO     [319f9c7a4d5b] Found: New York, United States
+2026-12-02 17:38:58,265  INFO     [319f9c7a4d5b] Asking OpenStreetMap for car rental (this can take up to a minute) ...
+2026-12-02 17:39:42,063  INFO     [319f9c7a4d5b] 43 places received.
+2026-12-02 17:39:43,513  INFO     [319f9c7a4d5b] Saved 43 businesses to C:\Users\osman\Desktop\money\output\car_rental_new_york_2026-12-02.xlsx
+2026-12-02 17:50:36,909  INFO     [c94b2c47b288] New search: Plumbers in New York (OpenStreetMap, max 300)
+2026-12-02 17:50:36,909  INFO     [c94b2c47b288] Finding "New York" on the map ...
+2026-12-02 17:50:37,659  INFO     [c94b2c47b288] Found: New York, United States
+2026-12-02 17:50:37,659  INFO     [c94b2c47b288] Asking OpenStreetMap for plumbers (this can take up to a minute) ...
+2026-12-02 17:50:38,525  WARNING  Overpass https://overpass-api.de/api/interpreter answered HTTP 502
+2026-12-02 17:50:38,525  INFO     [c94b2c47b288] Map server busy (HTTP 502), trying again ...
+2026-12-02 17:51:00,349  INFO     [c94b2c47b288] 44 places received.
+2026-12-02 17:51:00,516  INFO     [c94b2c47b288] Saved 43 businesses to C:\Users\osman\Desktop\money\output\plumbers_new_york_2026-12-02.xlsx
+2026-12-02 17:58:20,584  INFO     Started on http://127.0.0.1:8765
+2026-12-02 17:59:08,719  INFO     [2beb02ed1a51] New search: Car repair / garages in New York (OpenStreetMap, max 300)
+2026-12-02 17:59:08,719  INFO     [2beb02ed1a51] Finding "New York" on the map ...
+2026-12-02 17:59:10,180  INFO     [2beb02ed1a51] Found: New York, United States
+2026-12-02 17:59:10,180  INFO     [2beb02ed1a51] Asking OpenStreetMap for car repair / garages (this can take up to a minute) ...
+2026-12-02 18:00:04,734  INFO     [2beb02ed1a51] 300 places received.
+2026-12-02 18:00:05,567  INFO     [2beb02ed1a51] Saved 298 businesses to C:\Users\osman\Desktop\money\output\car_repair_garages_new_york_2026-12-02.xlsx
+2026-12-02 18:09:40,663  INFO     [24a855d1b9d6] New search: Cleaning companies in New York (OpenStreetMap, max 300)
+2026-12-02 18:09:40,663  INFO     [24a855d1b9d6] Finding "New York" on the map ...
+2026-12-02 18:09:44,192  INFO     [24a855d1b9d6] Found: New York, United States
+2026-12-02 18:09:44,192  INFO     [24a855d1b9d6] Asking OpenStreetMap for cleaning companies (this can take up to a minute) ...
+2026-12-02 18:10:25,894  INFO     [24a855d1b9d6] 11 places received.
+2026-12-02 18:10:25,977  INFO     [24a855d1b9d6] Saved 11 businesses to C:\Users\osman\Desktop\money\output\cleaning_companies_new_york_2026-12-02.xlsx
